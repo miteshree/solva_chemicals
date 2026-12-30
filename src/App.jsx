@@ -3,6 +3,7 @@ import { useEffect } from "react";
 import Home from "./pages/Home.jsx";
 import Products from "./pages/Products.jsx";
 import AboutUs from "./pages/AboutUs.jsx";
+import Packaging from "./pages/Packaging.jsx";
 
 function ScrollToHash() {
   const { pathname, hash } = useLocation();
@@ -34,6 +35,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/products" element={<Products />} />
+        <Route path="/packaging" element={<Packaging />} />
         <Route path="/about-us" element={<AboutUs />} />
       </Routes>
     </BrowserRouter>

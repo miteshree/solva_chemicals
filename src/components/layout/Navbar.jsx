@@ -82,6 +82,9 @@ export default function Navbar() {
           <Link className={styles.link} to="/products">
             Products
           </Link>
+          <Link className={styles.link} to="/packaging">
+            Packaging Solutions
+          </Link>
           <Link className={styles.link} to={{ pathname: "/", hash: "#sustainability" }}>
             Sustainability
           </Link>
@@ -140,6 +143,9 @@ export default function Navbar() {
             </Link>    
             <Link className={styles.mobileLink} to="/products" onClick={() => setOpen(false)}>
               Products
+            </Link>
+            <Link className={styles.mobileLink} to="/packaging" onClick={() => setOpen(false)}>
+              Packaging Solutions
             </Link>
             <Link
               className={styles.mobileLink}
